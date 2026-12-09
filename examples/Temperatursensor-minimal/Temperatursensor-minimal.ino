@@ -1,5 +1,6 @@
 // minimal Beispiel um mit dem Grove Temperatur Sensor V1.1/1.2 zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Temperature_Sensor_V1.2
 
 #include <math.h>
 
