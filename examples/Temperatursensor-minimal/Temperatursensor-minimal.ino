@@ -21,7 +21,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Temperature_Sensor_V1.2_minimal.ino");
+    Serial.println("Temperatursensor-minimal.ino");
 
     pinMode(sensorPin, INPUT);
 }
